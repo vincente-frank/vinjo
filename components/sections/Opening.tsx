@@ -53,16 +53,24 @@ export default function Opening() {
       <div className="op-two">
         <ul className="op-tiles" data-8b-items=":scope > li" data-8b-fixed="4">
           <li className="op-tile" style={{ '--opening-li-op-tile-translate-from-2': "150px" } as CSSProperties}>
-            <img className="m-photo" src="https://images.unsplash.com/photo-1649209979970-f01d950cc5ed?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8cmVjZWlwdHMlMjBjYWxjdWxhdG9yfGVufDF8MHx8fDE3OTEzNjU3MjN8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=360&amp;q=60" alt="Receipts, a cheque book and a calculator on a desk" width="1600" height="1254" loading="lazy" />
+            <img className="m-photo" src="/consultation.webp"
+            alt="Receipts, a cheque book and a calculator on a desk"
+            width="1600" height="1254" loading="lazy" />
           </li>
           <li className="op-tile" style={{ '--opening-li-op-tile-translate-from-2': "240px" } as CSSProperties}>
-            <img className="m-photo" src="https://images.unsplash.com/photo-1772588627342-5ec373e236d8?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTF8fHJlY2VpcHRzJTIwY2FsY3VsYXRvcnxlbnwxfDB8fHwxNzkxMzY1NzIzfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=420&amp;q=60" alt="Hands holding a tax form beside a calculator" width="1600" height="1067" loading="lazy" />
+            <img className="m-photo" src="/hero.webp"
+            alt="Hands holding a tax form beside a calculator"
+            width="1600" height="1067" loading="lazy" />
           </li>
           <li className="op-tile" style={{ '--opening-li-op-tile-translate-from-2': "190px" } as CSSProperties}>
-            <img className="m-photo" src="https://images.unsplash.com/photo-1710776531873-fa1c10b7a68f?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8OXx8cmVjZWlwdHMlMjBjYWxjdWxhdG9yfGVufDF8MHx8fDE3OTEzNjU3MjN8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=420&amp;q=60" alt="A calculator resting on a sheet of figures" width="1600" height="1067" loading="lazy" />
+            <img className="m-photo" src="/team.webp"
+            alt="A calculator resting on a sheet of figures"
+            width="1600" height="1067" loading="lazy" />
           </li>
           <li className="op-tile" style={{ '--opening-li-op-tile-translate-from-2': "280px" } as CSSProperties}>
-            <img className="m-photo" src="https://images.unsplash.com/photo-1632152133952-98b268dc4b86?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTl8fGFjY291bnRhbnQlMjBwYXBlcndvcmslMjBkZXNrfGVufDF8MHx8fDE3OTEzNjU3MjR8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=420&amp;q=60" alt="Printed forms and a pen on a wooden table" width="1600" height="1067" loading="lazy" />
+            <img className="m-photo" src="/keyboard.webp"
+            alt="Printed forms and a pen on a wooden table"
+            width="1600" height="1067" loading="lazy" />
           </li>
         </ul>
         <p className="m-text op-para l-b">

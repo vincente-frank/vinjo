@@ -10,12 +10,14 @@ export default function Contact() {
         <span>08:30</span>
         <span className="sr-only"> to </span>
         <span className="ct-frame">
-          <img className="m-photo" src="https://images.unsplash.com/photo-1602529079830-c217d8f2eda5?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8OHx8b2ZmaWNlJTIwa2V5c3xlbnwxfDF8fHwxNzkxMzY1Nzk2fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=150&amp;q=60" alt="A key in the lock of our office door" width="1600" height="2400" loading="lazy" />
+          <img className="m-photo" src="/hero3.webp"
+          alt="A key in the lock of our office door"
+          width="1600" height="2400" loading="lazy" />
         </span>
         <span>17:30</span>
         <span aria-hidden="true">)</span>
       </p>
-      <p className="m-text-3 ct-days">Open Monday to Friday · 1 Example Street, Bristol</p>
+      <p className="m-text-3 ct-days">Open Monday to Friday · Forest ya Zamani, BOT Mbeya</p>
 
       <div className="ct-grid">
         <span className="l-rule ct-rule" aria-hidden="true" />

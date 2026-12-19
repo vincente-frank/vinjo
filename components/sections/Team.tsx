@@ -12,7 +12,9 @@ export default function Team() {
       <ul className="tm-row" data-8b-items=":scope > li">
         <li className="tm-card" style={{ '--team-tilt': "-7deg" } as CSSProperties}>
           <div className="tm-photo">
-            <img className="m-photo" src="https://images.unsplash.com/photo-1655249493799-9cee4fe983bb?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8cG9ydHJhaXQlMjBwcm9mZXNzaW9uYWwlMjB3b21hbiUyMHBsYWluJTIwYmFja2dyb3VuZHxlbnwxfDF8fHwxNzkxMzY1NzEwfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=320&amp;q=60" alt="Portrait of Maya Lindqvist" width="1600" height="2400" loading="lazy" />
+            <img className="m-photo" src="/port3.jpeg"
+            alt="Portrait of Frank Vincent"
+            width="1600" height="2400" loading="lazy" />
           </div>
           <h3 className="m-text-4">Frank Vincent</h3>
           <p className="m-text-3 tm-role">Founder · fullstack-developer</p>
