@@ -1,9 +1,13 @@
 import { fileURLToPath, URL } from 'node:url';
+import { cloudflare } from '@cloudflare/vite-plugin';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), cloudflare({ viteEnvironment: { name: 'worker' } })],
+  environments: {
+    worker: { build: { sourcemap: true } }
+  },
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('.', import.meta.url))

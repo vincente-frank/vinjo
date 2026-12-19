@@ -7,9 +7,15 @@ A one-page React website for an accounting and bookkeeping firm that works for s
 ```bash
 npm install
 npm run dev       # Vite development server
-npm run build     # Type-checks and writes the static site to dist/
+npm run build     # Type-checks and writes the site and Worker config to dist/
 npm run preview   # Preview the production build
 ```
+
+## Deploy to Cloudflare Workers
+
+The project uses the Cloudflare Vite plugin and Wrangler. Run `npm run deploy` to build the app and deploy it. For Cloudflare Builds, use `npm run build` as the build command and `npx wrangler deploy` as the deploy command.
+
+The connected repository is this project directory, so leave Cloudflare's root directory at the repository root; do not set it to `nextjs` again. The build output and SPA fallback are configured in `wrangler.jsonc`.
 
 ## Where things are
 
