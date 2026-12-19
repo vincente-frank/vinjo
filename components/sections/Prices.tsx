@@ -101,7 +101,7 @@ export default function Prices() {
             </ul>
             <p className="m-text-4 pr-fee" data-8b-motion="post"
             data-post="right" style={{ '--post-translate-x-from': "36px", '--post-delay': "0.12s" } as CSSProperties}
-            data-8b-enter="90%">from Tsh 2,00,000/=<span className="m-text-3">once</span></p>
+            data-8b-enter="90%">from Tsh 1,000,000/=<span className="m-text-3">once</span></p>
             {" "}
             <span className="pr-rule" aria-hidden="true"
             data-8b-motion="rule" data-8b-enter="90%" />

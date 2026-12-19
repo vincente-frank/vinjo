@@ -8,37 +8,57 @@ export default function Reviews() {
         <span className="l-a">What our</span>
         <span className="l-b">clients say.</span>
       </h2>
+
       <ol className="rv-stack" data-8b-items=":scope > li">
         <li className="rv-sheet m-surface" style={{ '--i': "0" } as CSSProperties}>
           <blockquote>
-            <p className="m-text-4 rv-quote">“Three years in, I have never once wondered whether my VAT went in. That is the whole review.”</p>
+            <p className="m-text-4 rv-quote">
+            “Our new website completely changed how customers interact
+            with our business. It looks great, loads fast and works
+            perfectly on mobile.”
+            </p>
           </blockquote>
           <p className="m-text-3 rv-who">
             <span>Priya Nair</span>
             <span>Fern Street Flowers</span>
           </p>
         </li>
+
         <li className="rv-sheet m-surface-2" style={{ '--i': "1" } as CSSProperties}>
           <blockquote>
-            <p className="m-text-4 rv-quote">“They found four thousand pounds of expenses my old accountant never asked about. Then they filed a month early.”</p>
+            <p className="m-text-4 rv-quote">
+            “Our online visibility has improved, and we are getting
+            better results from search. The SEO work has made a real
+            difference.”
+            </p>
           </blockquote>
           <p className="m-text-3 rv-who">
             <span>Dan Cole</span>
             <span>Cole &amp; Pike Joinery</span>
           </p>
         </li>
+
         <li className="rv-sheet m-surface" style={{ '--i': "2" } as CSSProperties}>
           <blockquote>
-            <p className="m-text-4 rv-quote">“I send photos of receipts from the van. On the 22nd I get one page that tells me how we are doing.”</p>
+            <p className="m-text-4 rv-quote">
+            “They understood our idea from the beginning and turned
+            it into a mobile app that made our daily operations much
+            easier.”
+            </p>
           </blockquote>
           <p className="m-text-3 rv-who">
             <span>Lewis Marsh</span>
             <span>Redland Motors</span>
           </p>
         </li>
+
         <li className="rv-sheet m-surface-2" style={{ '--i': "3" } as CSSProperties}>
           <blockquote>
-            <p className="m-text-4 rv-quote">“Payroll for nine people, and I have not thought about it once since the day we switched.”</p>
+            <p className="m-text-4 rv-quote">
+            “From the branding to the final website, everything felt
+            consistent and professionally handled. Exactly what our
+            business needed.”
+            </p>
           </blockquote>
           <p className="m-text-3 rv-who">
             <span>Hana Wells</span>
@@ -46,6 +66,7 @@ export default function Reviews() {
           </p>
         </li>
       </ol>
+
     </section>
   );
 }

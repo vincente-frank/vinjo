@@ -16,35 +16,49 @@ export default function Contact() {
         <span aria-hidden="true">)</span>
       </p>
       <p className="m-text-3 ct-days">Open Monday to Friday · 1 Example Street, Bristol</p>
+
       <div className="ct-grid">
         <span className="l-rule ct-rule" aria-hidden="true" />
         {" "}
         <dl className="ct-lines" data-8b-items=":scope > div">
-          <div data-8b-motion="post" style={{ '--post-translate-x-from': "-36px", '--post-delay': "0s" } as CSSProperties} data-8b-enter="90%">
+          <div data-8b-motion="post"
+          style={{ '--post-translate-x-from': "-36px", '--post-delay': "0s" } as CSSProperties} data-8b-enter="90%">
             <dt className="m-text-3">Phone</dt>
             <dd className="m-text">
-              <a data-8b-placeholder="phone" className="m-link" href="tel:+441170000000">0117 000 0000</a>
+              <a data-8b-placeholder="phone" className="m-link"
+              href="tel:+255766355608">+255 766 355 608</a>
             </dd>
           </div>
-          <div data-8b-motion="post" style={{ '--post-translate-x-from': "-36px", '--post-delay': "0s" } as CSSProperties} data-8b-enter="90%">
+
+          <div data-8b-motion="post"
+          style={{ '--post-translate-x-from': "-36px", '--post-delay': "0s" } as CSSProperties} data-8b-enter="90%">
             <dt className="m-text-3">Email</dt>
             <dd className="m-text">
-              <a data-8b-placeholder="email" className="m-link" href="mailto:hello@evenkeel.example">hello@evenkeel.example</a>
+              <a data-8b-placeholder="email" className="m-link"
+              href="mailto:vincentfrank5432@gmail.com">
+              vincentfrank5432@gmail.com</a>
             </dd>
           </div>
+
           <div data-8b-motion="post" style={{ '--post-translate-x-from': "-36px", '--post-delay': "0s" } as CSSProperties} data-8b-enter="90%">
             <dt className="m-text-3">Office</dt>
-            <dd className="m-text">1 Example Street, Bristol BS1 0ZZ</dd>
+            <dd className="m-text">
+            BOT Mbeya, Forest ya zamani</dd>
           </div>
+
           <div data-8b-motion="post" style={{ '--post-translate-x-from': "-36px", '--post-delay': "0s" } as CSSProperties} data-8b-enter="90%">
             <dt className="m-text-3">First call</dt>
-            <dd className="m-text">Twenty minutes, free, with the accountant who would keep your books.</dd>
+            <dd className="m-text">
+            Twenty minutes, free, with the team that will bring
+            your ideas to life.</dd>
           </div>
         </dl>
+
         <div className="ct-right">
           <h2 className="m-text-2 ct-h"><span>Book a free</span> <span className="ct-h2">first call.</span></h2>
           <ContactForm />
         </div>
+
       </div>
     </section>
   );
